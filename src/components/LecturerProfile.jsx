@@ -255,6 +255,7 @@ import {
   FaReply,
   FaPaperPlane,
   FaGlobeEurope,
+  FaCode,
 } from "react-icons/fa";
 import { Context } from "./Context";
 
@@ -585,6 +586,22 @@ const LecturerDetailsPage = ({ lecturerId, onNavigate, onLogout }) => {
             <StatValue>Join community discussions</StatValue>
           </StatCard>
 
+    {lecturerId===6 &&<>
+    
+    <StatCard onClick={() => onNavigate("allexams")}>
+            <StatIcon><FaCode /></StatIcon>
+            <StatLabel>All Exams</StatLabel>
+            <StatValue>Manage All Exams</StatValue>
+          </StatCard>
+
+          <StatCard onClick={() => onNavigate("allsubmissions")}>
+            <StatIcon><FaCode /></StatIcon>
+            <StatLabel>All Submissions</StatLabel>
+            <StatValue>Manage All Submissions</StatValue>
+          </StatCard>
+          
+          </>
+          }
 
 
           <StatCard onClick={onLogout}>
@@ -593,6 +610,10 @@ const LecturerDetailsPage = ({ lecturerId, onNavigate, onLogout }) => {
             <StatValue>Sign out securely</StatValue>
           </StatCard>
         </StatsGrid>
+
+
+
+        
 
         {/* 🌿 Edit Phone Modal */}
         {isModalOpen && (

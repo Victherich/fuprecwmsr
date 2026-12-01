@@ -444,7 +444,7 @@ const filteredSubmissions = submissions.filter((sub) => {
            <SubmissionTitle>
                   {getCategoryInfo(sub.category_id)} {sub.exam_type?<span>- ({sub.exam_type})</span>:""}
                 </SubmissionTitle>
-              
+              <p>{sub.exam_id}</p>
           <StudentInfo>
             <strong>Student:</strong> {sub.student_name} ({sub.admission_number})
           </StudentInfo>

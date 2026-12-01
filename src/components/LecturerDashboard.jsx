@@ -32,6 +32,8 @@ import PostVideoLesson from './PostVideoLesson.jsx';
 import GeneralAssets from './GeneralAssets.jsx';
 import AssessmentAndFeedbacks from './AssessmentAndFeedbacks.jsx';
 import LecturerExamsManagement from './LecturerExamsManagement.jsx';
+import LecturerExamsManagementDev from './LecturerExamsManagementDev.jsx';
+import SubmissionsToLecturerDev from './SubmissionsToLecturerDev.jsx';
 
 
 // Styled Components
@@ -297,6 +299,10 @@ getLecturerById();
 
                         case 'exams':
                         return <LecturerExamsManagement lecturerId={lecturerInfo.id}/>;
+                           case 'allexams':
+                        return <LecturerExamsManagementDev/>;
+                        case 'allsubmissions':
+                        return <SubmissionsToLecturerDev/>;
       
       default:
         return <h1 style={{color:"green",textAlign:"center",width:"100%"}}>Welcome to your Dashboard</h1>;
